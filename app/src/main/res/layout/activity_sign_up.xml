@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".SignUpActivity">
+
+    <LinearLayout
+        android:layout_width="330.0dip"
+        android:layout_height="match_parent"
+        android:layout_centerInParent="true"
+        android:orientation="vertical"
+        android:padding="15.0dip">
+
+        <View
+            android:layout_width="0.0dip"
+            android:layout_height="140.0dip" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:text="Create Account"
+            android:textAppearance="@style/Base.TextAppearance.AppCompat.Large"
+            android:textColor="@color/bgsignin"
+            android:textStyle="bold" />
+        <LinearLayout
+            android:background="@color/white"
+            android:layout_gravity="center"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnEmail"
+                android:paddingRight="2dp"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:foreground="?android:attr/selectableItemBackground"
+                android:background="@drawable/ic_email"/>
+            <Button
+                android:id="@+id/btnFacebook"
+                android:paddingRight="2dp"
+                android:paddingLeft="2dp"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:foreground="?android:attr/selectableItemBackground"
+                android:background="@drawable/ic_facebook"/>
+            <Button
+                android:id="@+id/btnGoogle"
+                android:paddingRight="2dp"
+                android:paddingLeft="2dp"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:foreground="?android:attr/selectableItemBackground"
+                android:background="@drawable/ic_google"/>
+        </LinearLayout>
+        <View
+            android:layout_width="0.0dip"
+            android:layout_height="10dp" />
+
+        <com.hthiep.chatfirebase.customfonts.TextViewSFProDisplaySemibold
+            android:layout_marginTop="15dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="@string/txt_regis"
+            android:textColor="@color/blue_grey_800" />
+
+        <View
+            android:layout_width="0.0dip"
+            android:layout_height="80.0dip" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="USERNAME"
+            android:textAppearance="@style/Base.TextAppearance.AppCompat.Caption"
+            android:textColor="@color/blue_grey_300" />
+
+        <android.support.design.widget.TextInputEditText
+            android:id="@+id/edtUsername"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="-4.0dip"
+            android:layout_marginRight="-4.0dip"
+            android:baselineAligned="false"
+            android:inputType="text"
+            android:maxLength="50"
+            android:maxLines="1"
+            android:singleLine="true"
+            android:text=""
+            android:textColor="@color/blue_grey_800"
+            android:theme="@style/EditText.Green" />
+
+        <View
+            android:layout_width="0.0dip"
+            android:layout_height="@dimen/spacing_mlarge" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="PASSWORD"
+            android:textAppearance="@style/Base.TextAppearance.AppCompat.Caption"
+            android:textColor="@color/blue_grey_300" />
+
+        <android.support.design.widget.TextInputEditText
+            android:id="@+id/edtPassword"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="-4.0dip"
+            android:layout_marginRight="-4.0dip"
+            android:inputType="textPassword"
+            android:maxLength="50"
+            android:maxLines="1"
+            android:singleLine="true"
+            android:text=""
+            android:textColor="@color/blue_grey_800"
+            android:theme="@style/EditText.Green" />
+
+        <View
+            android:layout_width="0.0dip"
+            android:layout_height="@dimen/spacing_mxlarge" />
+
+        <Button
+            android:id="@+id/btnSignUp"
+            android:layout_width="300dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:background="@drawable/btn_rounded_green_300"
+            android:text="Sign Up"
+            android:textColor="@color/white" />
+
+
+        <ProgressBar
+            android:id="@+id/progressBar"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_gravity="center|bottom"
+            android:layout_marginBottom="20dp"
+            android:visibility="gone" />
+    </LinearLayout>
+
+</RelativeLayout>

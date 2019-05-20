@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1094866641896",
+    "firebase_url": "https://chatfirebase-d5e0c.firebaseio.com",
+    "project_id": "chatfirebase-d5e0c",
+    "storage_bucket": "chatfirebase-d5e0c.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1094866641896:android:5b93300a371a42d8",
+        "android_client_info": {
+          "package_name": "com.hthiep.chatfirebase"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1094866641896-01kv27hvno787i6f2sqhhob9vg70qjbf.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.hthiep.chatfirebase",
+            "certificate_hash": "f122587d6a1e4c57418883eee179411848e4a362"
+          }
+        },
+        {
+          "client_id": "1094866641896-o7avnbtj979uuovl54hah3qrukhlicj0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDm3hy5BiJbvX5RdDP9-liDlYQYGk51fgY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1094866641896-o7avnbtj979uuovl54hah3qrukhlicj0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

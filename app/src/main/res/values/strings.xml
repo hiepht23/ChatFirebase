@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">ChatFirebase</string>
+    <string name="txt_intro_1">To keep connect with us please</string>
+    <string name="txt_intro_2">login with your personal info</string>
+    <string name="txt_signin">Sign in to continue</string>
+    <string name="minimum_password">Độ dài mật khẩu quá ngắn, yêu cầu nhập mật khẩu >6 ký tự</string>
+    <string name="auth_failed">Xác thực tài khoản thất bại</string>
+    <string name="txt_regis">or use your email for registration</string>
+    <string name="regis_success">Đăng ký tài khoản thành công</string>
+    <string name="regis_fail">Đăng ký tài khoản thất bại</string>
+    <string name="signin_success">Đăng nhập tài khoản thành công</string>
+    <string name="signin_fail">Đăng nhập tài khoản thất bại</string>
+    <string name="message_click_back_again_to_exit">Nhấn back lần nữa để thoát khỏi ứng dụng</string>
+</resources>
